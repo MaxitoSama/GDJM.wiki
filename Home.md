@@ -54,3 +54,4 @@ For Testing:
  - God Mode			= "F10"
 
 7. License.
+[[Licence|Licence]]
