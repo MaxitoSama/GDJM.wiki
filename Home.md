@@ -54,4 +54,10 @@ For Testing:
  - God Mode			= "F10"
 
 ## License.
-1. [[MIT Licence|Licence]]
+Licence: [[MIT|Licence]]
+
+Tile Map: [Link](http://www.gameart2d.com/free-platformer-game-tileset.html)
+
+Main Character:	[Link](http://www.gameart2d.com/ninja-adventure---free-sprites.html)
+
+Background Music: [Link](https://www.youtube.com/watch?v=KCoqdCjzFV8)
