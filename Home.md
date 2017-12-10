@@ -1,17 +1,16 @@
-#Ninja's Path
+# Ninja's Path
 
-##Introduction
+## Introduction
 This is a 2D Platformer game created with the only purpose of learning how to create a game as a team.
 
-##The Team
-[photo_team
+## The Team
+[photo_team](link)
 Marc Garcia Uceda: He is responsible for the pathfinding, map drawing, entity system, the base structure for the GUI and the differential time of the game.
 Josep Pi: He is responsible for the sprite sheets, the animations of the game, the user experience, the level design, keep the track of the goals, the web creation and applying the code provided by Marc and making some changes/ask for advice to Marc for changing it.
 
 Both were active in the process of creating the GUI for the game.
 
-Short explanation of the main core subsystems, including any innovation done out of the core
-requirements.
+## Core systems of the game.
 Some of the goals we want to accomplish for the main core subsystems are:
 - Printing a map using c++ and XML provided code provided by the program Tiled.
 - Learning how a timer works and how it could help with the refresh rate of our game.
@@ -24,13 +23,13 @@ Some of the goals we want to accomplish for the main core subsystems are:
 - Create Slowmotion.
 - Creating behaviours in the enemies using the pathfinding code.
 
-Links
+## Links
 - Repository: (https://github.com/MaxitoSama/GDJM)
 - Release: (https://github.com/MaxitoSama/GDJM/releases)
 
 One minute video that shows the gameplay.
 
-Instructions to play
+## Instructions to play
 Your goal is to reach the end of the map by going all the way to the right.
 
 For gameplay:
