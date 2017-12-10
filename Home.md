@@ -53,5 +53,5 @@ For Testing:
  - Load				= "F6"
  - God Mode			= "F10"
 
-7. License.
-[[Licence|Licence]]
+## License.
+1. [[MIT Licence|Licence]]
