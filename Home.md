@@ -29,7 +29,7 @@ Some of the goals we want to accomplish for the main core subsystems are:
 - Repository: (https://github.com/MaxitoSama/GDJM)
 - Release: (https://github.com/MaxitoSama/GDJM/releases)
 
-One minute video that shows the gameplay.
+## Gameplay Video
 
 ## Instructions to play
 Your goal is to reach the end of the map by going all the way to the right.
